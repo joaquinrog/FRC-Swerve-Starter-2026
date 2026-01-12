@@ -5,15 +5,13 @@
 package frc.robot.subsystems.drive;
 
 import edu.wpi.first.math.MathUtil;
+import frc.robot.Constants.DriveConstants;
 
 /** Add your docs here. */
 public class ModuleIOSim implements ModuleIO {
 
     private double driveAppliedVolts = 0.0;
     private double turnAppliedVolts = 0.0;
-
-    private final double MAX_SPEED_MPS = 5.0;
-    private final double MAX_TURN_RADPS = 25.0;
 
     private double currentDrivePos = 0.0;
     private double currentTurnPos = 0.0;
@@ -22,8 +20,8 @@ public class ModuleIOSim implements ModuleIO {
     public void updateInputs(ModuleIOInputs inputs) {
         double dt = 0.02;
 
-        double driveVel = (driveAppliedVolts / 12) * MAX_SPEED_MPS;
-        double turnVel = (turnAppliedVolts / 12) * MAX_TURN_RADPS;
+        double driveVel = (driveAppliedVolts / 12) * DriveConstants.kMaxSpeedMPS;
+        double turnVel = (turnAppliedVolts / 12) * DriveConstants.kTurnSpeedRPS;
 
         currentDrivePos += driveVel * dt;
         currentTurnPos += turnVel * dt;

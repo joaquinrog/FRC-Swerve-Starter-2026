@@ -34,7 +34,7 @@ public class Constants {
                 kModuleTranslations[2],
                 kModuleTranslations[3]);
 
-        public static final double kMaxSpeedMPS = 1.5;
+        public static final double kMaxSpeedMPS = 4.5;
 
         public static final double kTurnSpeedRPS = 5.0;
     }
