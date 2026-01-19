@@ -18,7 +18,7 @@ public class ModuleIOSim implements ModuleIO {
 
     @Override
     public void updateInputs(ModuleIOInputs inputs) {
-        double dt = 0.02;
+        double dt = 0.02; //20ms que es el paso del tiempo en el robot
 
         double driveVel = (driveAppliedVolts / 12) * DriveConstants.kMaxSpeedMPS;
         double turnVel = (turnAppliedVolts / 12) * DriveConstants.kTurnSpeedRPS;
